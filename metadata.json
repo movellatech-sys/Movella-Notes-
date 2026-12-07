@@ -1,0 +1,6 @@
+{
+  "name": "Movella Notes",
+  "description": "A private, device-only notes app with search, pinning, color labels, system dark/light theme, and plain-text sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
